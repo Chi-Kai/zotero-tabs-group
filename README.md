@@ -1,3 +1,5 @@
+
+
 # Zotero Plugin Template
 
 ![GitHub Repo stars](https://img.shields.io/github/stars/windingwind/zotero-better-notes?label=zotero-better-notes)
@@ -57,7 +59,7 @@ If you are using this repo, I recommended that you put this badge ([![Using Zote
 
 This repo provides examples for [zotero-plugin-toolkit](https://github.com/windingwind/zotero-plugin-toolkit) APIs.
 
-Search `@example` in `src/examples.ts`. The examples are called in `src/hooks.ts`.
+Search `@example` in `src/modules/examples.ts`. The examples are called in `src/hooks.ts`.
 
 ### Basic Examples
 
